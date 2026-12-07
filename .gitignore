@@ -1,0 +1,32 @@
+# --- Node / frontend (Vite + React) ---
+node_modules/
+dist/
+
+# --- Rust / Tauri ---
+target/
+gen/schemas
+# Windows SDK cache downloaded by cargo-xwin during Windows cross-builds
+.xwin/
+
+# --- Pliki środowiskowe / sekrety ---
+.env
+.env.*
+!.env.example
+
+# --- Logi ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- System operacyjny ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editor / IDE ---
+.idea/
+*.iml
+*.swp
